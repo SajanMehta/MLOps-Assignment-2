@@ -1,0 +1,14 @@
+artifact_uri: file:///content/feature_repo/feature_repo/mlruns/0/85ba1f781f3b44009d5055b6be8b42cb/artifacts
+end_time: 1761669879412
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 85ba1f781f3b44009d5055b6be8b42cb
+run_name: Feast ML Pipeline
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761669878443
+status: 3
+tags: []
+user_id: root

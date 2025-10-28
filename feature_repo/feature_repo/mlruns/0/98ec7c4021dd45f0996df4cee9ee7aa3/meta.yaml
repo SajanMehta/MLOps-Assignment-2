@@ -1,0 +1,14 @@
+artifact_uri: file:///content/feature_repo/feature_repo/mlruns/0/98ec7c4021dd45f0996df4cee9ee7aa3/artifacts
+end_time: 1761669918588
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 98ec7c4021dd45f0996df4cee9ee7aa3
+run_name: Feature_Version_v1_Hyperparameters_1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761669916081
+status: 4
+tags: []
+user_id: root
